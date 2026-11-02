@@ -28,3 +28,4 @@
 2026-11-02T10:28:17+07:00 - chore(ci): verify markdownlint and backend check workflows
 2026-11-02T16:39:30+07:00 - feat(core): scaffold FastAPI backend and adversarial wargame engine
 2026-11-02T17:54:21+07:00 - feat(db): enable SQLite WAL mode for concurrent wargame state writes
+2026-11-02T19:53:58+07:00 - feat(telemetry): build 1M synthetic FinTech transaction telemetry generator
