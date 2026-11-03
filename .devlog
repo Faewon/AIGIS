@@ -32,3 +32,4 @@
 2026-11-02T23:25:40+07:00 - perf(telemetry): batch-insert synthetic ledger events with WAL checkpointing
 2026-11-03T11:32:15+07:00 - feat(exploit): implement TOCTOU race-condition reproducer on mock wallet target
 2026-11-03T15:47:27+07:00 - feat(exploit): add BOLA/IDOR authorization bypass probe for account endpoints
+2026-11-03T20:24:17+07:00 - feat(agents): design red-team attacker and blue-team defender agent loop
