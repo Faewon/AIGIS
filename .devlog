@@ -45,3 +45,4 @@
 2026-11-05T14:20:16+07:00 - feat(frontend): add side-by-side baseline vs remediated evidence viewer
 2026-11-06T11:52:59+07:00 - feat(core): scaffold FastAPI backend and adversarial wargame engine
 2026-11-06T13:07:08+07:00 - feat(db): enable SQLite WAL mode for concurrent wargame state writes
+2026-11-06T14:43:09+07:00 - feat(telemetry): build 1M synthetic FinTech transaction telemetry generator
