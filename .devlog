@@ -219,3 +219,4 @@
 2026-11-08T19:57:36+07:00 - feat(compare): compare baseline vs patched mock target behavior with evidence
 2026-11-08T20:53:24+07:00 - fix(toctou): enforce atomic row-level balance lock in patched target variant
 2026-11-08T22:23:29+07:00 - fix(bola): add strict tenant and owner assertion middleware in patched target
+2026-11-08T22:34:51+07:00 - feat(jobs): add durable wargame job queue with resumable execution state
