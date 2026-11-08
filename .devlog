@@ -207,3 +207,4 @@
 2026-11-28T23:23:41+07:00 - test(ci): stabilize review confirmation helper and UTF-8 subprocess handling
 2026-11-08T09:32:50+07:00 - docs: clarify local-only adversarial simulation scope and safety guardrails
 2026-11-08T09:52:30+07:00 - chore(ci): verify markdownlint and backend check workflows
+2026-11-08T10:18:33+07:00 - feat(core): scaffold FastAPI backend and adversarial wargame engine
