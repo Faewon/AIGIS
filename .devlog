@@ -69,3 +69,4 @@
 2026-11-09T11:11:50+07:00 - perf(db): index telemetry event timestamps and correlation IDs
 2026-11-09T14:52:57+07:00 - fix(jobs): handle graceful cancellation and partial evidence persistence
 2026-11-09T18:20:25+07:00 - docs(arch): add Mermaid classifier flow and proving ground diagrams
+2026-11-09T18:50:35+07:00 - docs: clarify local-only adversarial simulation scope and safety guardrails
