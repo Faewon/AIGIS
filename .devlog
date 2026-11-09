@@ -67,3 +67,4 @@
 2026-11-09T10:53:30+07:00 - test(ci): stabilize review confirmation helper and UTF-8 subprocess handling
 2026-11-09T11:10:49+07:00 - refactor(backend): decouple mock target runner from scoring orchestrator
 2026-11-09T11:11:50+07:00 - perf(db): index telemetry event timestamps and correlation IDs
+2026-11-09T14:52:57+07:00 - fix(jobs): handle graceful cancellation and partial evidence persistence
