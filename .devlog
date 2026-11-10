@@ -72,3 +72,4 @@
 2026-11-09T18:50:35+07:00 - docs: clarify local-only adversarial simulation scope and safety guardrails
 2026-11-09T19:34:11+07:00 - chore(ci): verify markdownlint and backend check workflows
 2026-11-09T20:00:03+07:00 - feat(core): scaffold FastAPI backend and adversarial wargame engine
+2026-11-10T13:45:10+07:00 - feat(db): enable SQLite WAL mode for concurrent wargame state writes
