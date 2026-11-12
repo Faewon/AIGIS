@@ -92,3 +92,4 @@
 2026-11-12T14:13:45+07:00 - fix(frontend): improve responsive panel layout for narrow viewports
 2026-11-12T14:40:48+07:00 - test(backend): add regression suite for TOCTOU double-spend reproduction
 2026-11-12T18:17:30+07:00 - test(backend): add BOLA/IDOR authorization boundary integration tests
+2026-11-12T22:40:34+07:00 - test(ci): stabilize review confirmation helper and UTF-8 subprocess handling
