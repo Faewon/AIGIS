@@ -91,3 +91,4 @@
 2026-11-12T12:06:46+07:00 - fix(frontend): tighten Content-Security-Policy headers and font loading
 2026-11-12T14:13:45+07:00 - fix(frontend): improve responsive panel layout for narrow viewports
 2026-11-12T14:40:48+07:00 - test(backend): add regression suite for TOCTOU double-spend reproduction
+2026-11-12T18:17:30+07:00 - test(backend): add BOLA/IDOR authorization boundary integration tests
