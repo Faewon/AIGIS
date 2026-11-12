@@ -85,3 +85,4 @@
 2026-11-11T14:19:56+07:00 - fix(bola): add strict tenant and owner assertion middleware in patched target
 2026-11-11T16:26:38+07:00 - feat(jobs): add durable wargame job queue with resumable execution state
 2026-11-11T23:18:38+07:00 - feat(postgres): add PostgreSQL snapshot adapter and integration compose file
+2026-11-12T09:21:34+07:00 - fix(security): isolate LLM provider credentials from mock target runtime
