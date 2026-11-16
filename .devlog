@@ -115,3 +115,4 @@
 2026-11-15T18:44:23+07:00 - feat(postgres): add PostgreSQL snapshot adapter and integration compose file
 2026-11-15T19:55:40+07:00 - fix(security): isolate LLM provider credentials from mock target runtime
 2026-11-15T21:14:16+07:00 - feat(frontend): build wargame telemetry dashboard and live run timeline
+2026-11-16T09:28:00+07:00 - feat(frontend): add side-by-side baseline vs remediated evidence viewer
