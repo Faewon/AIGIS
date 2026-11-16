@@ -122,3 +122,4 @@
 2026-11-16T17:19:50+07:00 - test(backend): add BOLA/IDOR authorization boundary integration tests
 2026-11-16T19:49:53+07:00 - test(ci): stabilize review confirmation helper and UTF-8 subprocess handling
 2026-11-16T22:28:59+07:00 - refactor(backend): decouple mock target runner from scoring orchestrator
+2026-11-16T23:14:22+07:00 - perf(db): index telemetry event timestamps and correlation IDs
