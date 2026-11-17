@@ -237,3 +237,4 @@
 2026-11-17T17:15:59+07:00 - docs(arch): add Mermaid classifier flow and proving ground diagrams
 2026-11-17T17:33:08+07:00 - docs: clarify local-only adversarial simulation scope and safety guardrails
 2026-11-17T17:37:07+07:00 - chore(ci): verify markdownlint and backend check workflows
+2026-11-17T17:44:07+07:00 - feat(core): scaffold FastAPI backend and adversarial wargame engine
