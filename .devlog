@@ -242,3 +242,4 @@
 2026-11-17T20:09:34+07:00 - feat(telemetry): build 1M synthetic FinTech transaction telemetry generator
 2026-11-17T22:30:37+07:00 - perf(telemetry): batch-insert synthetic ledger events with WAL checkpointing
 2026-11-17T23:35:20+07:00 - feat(exploit): implement TOCTOU race-condition reproducer on mock wallet target
+2026-11-17T23:45:29+07:00 - feat(exploit): add BOLA/IDOR authorization bypass probe for account endpoints
