@@ -240,3 +240,4 @@
 2026-11-17T17:44:07+07:00 - feat(core): scaffold FastAPI backend and adversarial wargame engine
 2026-11-17T19:57:06+07:00 - feat(db): enable SQLite WAL mode for concurrent wargame state writes
 2026-11-17T20:09:34+07:00 - feat(telemetry): build 1M synthetic FinTech transaction telemetry generator
+2026-11-17T22:30:37+07:00 - perf(telemetry): batch-insert synthetic ledger events with WAL checkpointing
