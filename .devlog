@@ -140,3 +140,4 @@
 2026-11-18T17:35:38+07:00 - fix(toctou): enforce atomic row-level balance lock in patched target variant
 2026-11-18T17:51:24+07:00 - fix(bola): add strict tenant and owner assertion middleware in patched target
 2026-11-18T18:52:10+07:00 - feat(jobs): add durable wargame job queue with resumable execution state
+2026-11-18T18:55:59+07:00 - feat(postgres): add PostgreSQL snapshot adapter and integration compose file
