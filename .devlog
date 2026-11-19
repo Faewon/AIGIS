@@ -145,3 +145,4 @@
 2026-11-18T21:45:04+07:00 - feat(frontend): build wargame telemetry dashboard and live run timeline
 2026-11-19T14:39:32+07:00 - feat(frontend): add side-by-side baseline vs remediated evidence viewer
 2026-11-19T15:08:13+07:00 - fix(frontend): tighten Content-Security-Policy headers and font loading
+2026-11-19T16:22:06+07:00 - fix(frontend): improve responsive panel layout for narrow viewports
