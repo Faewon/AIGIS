@@ -152,3 +152,4 @@
 2026-11-19T22:47:11+07:00 - refactor(backend): decouple mock target runner from scoring orchestrator
 2026-11-19T23:08:42+07:00 - perf(db): index telemetry event timestamps and correlation IDs
 2026-11-20T10:13:19+07:00 - fix(jobs): handle graceful cancellation and partial evidence persistence
+2026-11-20T11:52:18+07:00 - docs(arch): add Mermaid classifier flow and proving ground diagrams
