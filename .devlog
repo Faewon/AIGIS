@@ -166,3 +166,4 @@
 2026-11-21T19:44:09+07:00 - feat(remediation): implement automated patch proposal and diff verification
 2026-11-21T19:56:47+07:00 - feat(compare): compare baseline vs patched mock target behavior with evidence
 2026-11-21T22:49:50+07:00 - fix(toctou): enforce atomic row-level balance lock in patched target variant
+2026-11-22T12:39:54+07:00 - fix(bola): add strict tenant and owner assertion middleware in patched target
