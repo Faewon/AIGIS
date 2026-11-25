@@ -182,3 +182,4 @@
 2026-11-25T12:21:44+07:00 - fix(jobs): handle graceful cancellation and partial evidence persistence
 2026-11-25T14:22:19+07:00 - docs(arch): add Mermaid classifier flow and proving ground diagrams
 2026-11-25T15:59:46+07:00 - docs: clarify local-only adversarial simulation scope and safety guardrails
+2026-11-25T16:59:48+07:00 - chore(ci): verify markdownlint and backend check workflows
