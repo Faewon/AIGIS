@@ -187,3 +187,4 @@
 2026-11-25T18:26:51+07:00 - feat(db): enable SQLite WAL mode for concurrent wargame state writes
 2026-11-25T18:36:40+07:00 - feat(telemetry): build 1M synthetic FinTech transaction telemetry generator
 2026-11-25T21:49:55+07:00 - perf(telemetry): batch-insert synthetic ledger events with WAL checkpointing
+2026-11-26T10:57:46+07:00 - feat(exploit): implement TOCTOU race-condition reproducer on mock wallet target
