@@ -190,3 +190,4 @@
 2026-11-26T10:57:46+07:00 - feat(exploit): implement TOCTOU race-condition reproducer on mock wallet target
 2026-11-26T15:33:59+07:00 - feat(exploit): add BOLA/IDOR authorization bypass probe for account endpoints
 2026-11-26T17:22:34+07:00 - feat(agents): design red-team attacker and blue-team defender agent loop
+2026-11-26T17:41:28+07:00 - feat(classifier): add multi-stage vulnerability classifier and severity scoring
