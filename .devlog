@@ -255,3 +255,4 @@
 2026-11-27T14:45:57+07:00 - feat(jobs): add durable wargame job queue with resumable execution state
 2026-11-27T15:00:26+07:00 - feat(postgres): add PostgreSQL snapshot adapter and integration compose file
 2026-11-27T16:45:51+07:00 - fix(security): isolate LLM provider credentials from mock target runtime
+2026-11-27T17:00:45+07:00 - feat(frontend): build wargame telemetry dashboard and live run timeline
