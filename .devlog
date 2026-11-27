@@ -262,3 +262,4 @@
 2026-11-27T17:42:19+07:00 - test(backend): add regression suite for TOCTOU double-spend reproduction
 2026-11-27T18:52:48+07:00 - test(backend): add BOLA/IDOR authorization boundary integration tests
 2026-11-27T20:42:19+07:00 - test(ci): stabilize review confirmation helper and UTF-8 subprocess handling
+2026-11-27T21:50:15+07:00 - refactor(backend): decouple mock target runner from scoring orchestrator
