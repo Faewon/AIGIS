@@ -250,3 +250,4 @@
 2026-11-27T13:43:12+07:00 - feat(classifier): add multi-stage vulnerability classifier and severity scoring
 2026-11-27T13:57:07+07:00 - feat(remediation): implement automated patch proposal and diff verification
 2026-11-27T14:26:10+07:00 - feat(compare): compare baseline vs patched mock target behavior with evidence
+2026-11-27T14:34:58+07:00 - fix(toctou): enforce atomic row-level balance lock in patched target variant
