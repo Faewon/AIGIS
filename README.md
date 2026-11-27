@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.png" alt="AIGIS Adversarial Proving Ground Banner" width="100%"/>
+
 # AIGIS: Adversarial Intelligence for Generative Immunity & Security
 
 **Local Multi-Agent Wargaming & Remediation Simulation for FinTech Business Logic**
@@ -9,13 +11,20 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/Faewon/AIGIS"><img src="https://img.shields.io/badge/AIGIS-Local%20Proof%20of%20Concept-4f46e5.svg?style=for-the-badge" alt="AIGIS local proof of concept"/></a>
+  <a href="https://github.com/Faewon/AIGIS"><img src="https://img.shields.io/badge/AIGIS-Local%20Proof%20of%20Concept-0284C7.svg?style=for-the-badge" alt="AIGIS local proof of concept"/></a>
   <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/Backend-FastAPI%20Async-009688.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Runtime-Python%203.10%2B-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+"/></a>
   <a href="https://www.sqlite.org/"><img src="https://img.shields.io/badge/Telemetry-1%2C000%2C000%20Events-003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite WAL"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Scope-Simulation%20Demo-6B7280.svg?style=for-the-badge" alt="Simulation Demo"/></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="MIT License"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Scope-Simulation%20Demo-475569.svg?style=for-the-badge" alt="Simulation Demo"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-059669.svg?style=for-the-badge" alt="MIT License"/></a>
 </p>
+
+[Feature Overview](#feature-overview-demo-scope) •
+[Architecture](#system-architecture) •
+[5-Agent Swarm](#the-5-agent-swarm-deep-dive) •
+[Quick Start](#quick-start-guide) •
+[REST API](#rest-api-specification) •
+[Docs Index](docs/README.md)
 
 </div>
 
@@ -178,18 +187,15 @@ Optional edge lock templates take the user ID from the authenticated request con
 
 AIGIS evaluates requests across four observable vectors. Neither the ground-truth `is_attack` label nor `user_id` is used as a feature (the simulator names attackers `usr_botnet_*`, so using it would leak the label):
 
-```
-[Raw Telemetry Ingestion]
-           |
-           +---> Vector 1: Concurrency Velocity (burst stream id & rank)
-           +---> Vector 2: Infrastructure ASN (Datacenter proxy AWS/Hetzner)
-           +---> Vector 3: Bot Client Fingerprint (httpx, curl, go user agents)
-           +---> Vector 4: State Mutation Idempotency (Unkeyed /claim requests)
-           |
-   [Anomaly Scoring: S = SUM(w_i * v_i)]
-           |
-           +---> S >= 0.45: ATTACK-LIKE
-           +---> S <  0.45: BENIGN
+```mermaid
+flowchart LR
+    Ingest["Raw Telemetry Ingestion"] --> V1["Vector 1: Concurrency Velocity<br/>(burst_stream_id & rank)"]
+    Ingest --> V2["Vector 2: Infrastructure ASN<br/>(Datacenter proxy flag)"]
+    Ingest --> V3["Vector 3: Bot Fingerprint<br/>(httpx / curl / go clients)"]
+    Ingest --> V4["Vector 4: Idempotency<br/>(Unkeyed /claim mutations)"]
+    V1 & V2 & V3 & V4 --> Score["Anomaly Score<br/>S = SUM(w_i * v_i)"]
+    Score -- "S >= 0.45" --> Attack["ATTACK-LIKE"]
+    Score -- "S < 0.45" --> Benign["BENIGN"]
 ```
 
 ### Classifier Evaluation
@@ -327,11 +333,11 @@ synchronous routes are separate. Expired leases become `INTERRUPTED` or
 manifests and rejects incompatible source versions. See
 [wargame execution and evidence](docs/wargame-improvements.md).
 
-Local verification on **2026-11-10**: **88 tests discovered, 86 passed,
-2 PostgreSQL integration tests skipped**; extended offline project checks and
+Local verification on **2026-11-20**: **94 tests discovered, 92 passed,
+2 PostgreSQL integration tests skipped** (covered in CI via the `postgres-integration` service-container job); extended offline project checks and
 local documentation-link checks passed. Browser checks were **not rerun** in this
 review; an earlier Edge suite pass is historical evidence only. Skips do not verify real PostgreSQL
-connectivity. Re-run tests for your checkout; see
+connectivity locally. Re-run tests for your checkout; see
 [verification commands](docs/postgresql.md#verification).
 
 ### Remaining validation and development priorities
@@ -402,6 +408,10 @@ This table highlights the main routes. Set `AIGIS_ENABLE_DOCS=1` before starting
 
 ```
 AIGIS/
+|-- assets/
+|   `-- banner.png                   # Adversarial proving-ground README hero banner
+|-- scripts/
+|   `-- build_banner.py              # Reproducible Pillow banner generator
 |-- backend/
 |   |-- agents/
 |   |   |-- adversarial_trainer.py   # Wargame orchestration engine
