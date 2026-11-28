@@ -200,3 +200,4 @@
 2026-11-27T13:20:30+07:00 - fix(security): isolate LLM provider credentials from mock target runtime
 2026-11-27T13:51:38+07:00 - feat(frontend): build wargame telemetry dashboard and live run timeline
 2026-11-27T18:29:02+07:00 - feat(frontend): add side-by-side baseline vs remediated evidence viewer
+2026-11-28T11:44:00+07:00 - fix(frontend): tighten Content-Security-Policy headers and font loading
