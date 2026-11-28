@@ -202,3 +202,4 @@
 2026-11-27T18:29:02+07:00 - feat(frontend): add side-by-side baseline vs remediated evidence viewer
 2026-11-28T11:44:00+07:00 - fix(frontend): tighten Content-Security-Policy headers and font loading
 2026-11-28T11:46:36+07:00 - fix(frontend): improve responsive panel layout for narrow viewports
+2026-11-28T14:33:17+07:00 - test(backend): add regression suite for TOCTOU double-spend reproduction
