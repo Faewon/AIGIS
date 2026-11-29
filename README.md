@@ -94,42 +94,9 @@ are scoped to the active database.
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    subgraph Data_Layer["TELEMETRY & KNOWLEDGE LAYER"]
-        StreamEngine["Continuous Telemetry Stream Engine<br/>(10-100 TPS Ingestion Buffer)"]
-        IncidentKB[("Incident Memory & Threat KB<br/>(Historical Vulnerabilities & Patches)")]
-        PolicyStore["Contextual Policies & SLAs<br/>(Flash Sale Schedules & Thresholds)"]
-    end
-
-    subgraph Agent_Swarm["5-ROLE LOCAL SIMULATION WORKFLOW"]
-        Sentinel["Agent 1: FinTech Sentinel<br/>(Time-Series Drift & Velocity Derivative)"]
-        Investigator["Agent 2: Deep Quant Investigator<br/>(In-Process Read-Only SQL RCA)"]
-        RedTeam["Agent 3: Red Adversary & Exploit Fuzzer<br/>(Regex Shadow API Scan & Coroutine Bursts)"]
-        BlueTeam["Agent 4: Auto-Remediator (Blue Aegis)<br/>(Reference Patch Templates)"]
-        Arbiter["Agent 5: Compliance Arbiter & Copilot<br/>(Mock Regression Checks & Draft Work Orders)"]
-    end
-
-    subgraph Interface_Layer["TECHNICAL OPERATIONS CONSOLE"]
-        TelemetryGrid["Browser Telemetry Explorer & Dashboard"]
-        CopilotChat["SecOps Copilot Q&A & Handoff"]
-        WorkOrderView["Canary Plan Preview (5% -> 25% -> 100%)"]
-    end
-
-    StreamEngine --> Sentinel
-    PolicyStore --> Sentinel
-    Sentinel -- "Critical Drift Detected" --> Investigator
-    Sentinel -- "Contextual Stand-Down" --> TelemetryGrid
-
-    RedTeam -- "Discovered Shadow API" --> Investigator
-    Investigator <--> IncidentKB
-    Investigator -- "Quantitative RCA Dossier" --> BlueTeam
-    BlueTeam -- "Reference Patch" --> Arbiter
-    Arbiter -- "Mock Evidence & Simulated PR Text" --> WorkOrderView
-
-    CopilotChat -- "Operator Diagnostic Request" --> Investigator
-    Investigator -- "Analysis Telemetry" --> CopilotChat
-```
+<div align="center">
+  <img src="assets/architecture.png" alt="AIGIS System Architecture Blueprint" width="100%"/>
+</div>
 
 ---
 
